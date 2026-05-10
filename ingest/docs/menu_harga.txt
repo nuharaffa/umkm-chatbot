@@ -1,0 +1,40 @@
+# Nuharaffa Kitchen — Daftar Menu & Harga
+
+## Custom Cake (Kue Ulang Tahun)
+| Ukuran | Harga |
+|--------|-------|
+| 16 cm (1 tingkat) | Rp 150.000 |
+| 20 cm (1 tingkat) | Rp 250.000 |
+| 24 cm (2 tingkat) | Rp 400.000 |
+
+### Varian Rasa:
+- Coklat
+- Vanilla
+- Red Velvet
+- Matcha
+- Taro
+
+### Topping & Dekorasi:
+- Whipping cream: +Rp 20.000
+- Cream cheese: +Rp 30.000
+- Custom foto edible: +Rp 50.000
+- Dekorasi fondant: +Rp 75.000
+
+## Brownies
+| Varian | Harga |
+|--------|-------|
+| Brownies Panggang Original | Rp 45.000 |
+| Brownies Panggang Coklat Double | Rp 55.000 |
+| Brownies Kukus | Rp 40.000 |
+
+## Cookies
+| Varian | Harga |
+|--------|-------|
+| Chocolate Chip Cookies (toples) | Rp 35.000 |
+| Butter Cookies (toples) | Rp 30.000 |
+| Nastar (toples) | Rp 40.000 |
+
+## Catatan:
+- Harga belum termasuk ongkos kirim
+- Pemesanan custom cake minimal H-3 dari tanggal acara
+- Pembayaran DP 50% di muka, pelunasan saat kue selesai
