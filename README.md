@@ -4,7 +4,7 @@ Chatbot AI berbasis RAG yang menjawab pertanyaan pelanggan berdasarkan dokumen b
 
 > Dibangun oleh [Nuharaffa](https://github.com/nuharaffa) - solusi nyata untuk scale up bisnis UMKM.
 
-**Live:** **[umkm.nuharaffa.com](https://umkm.nuharaffa.com)**
+**Live:** **[Raffa Kitchen](https://kitchen.nuharaffa.com)**
 
 <img width="600" height=auto alt="image" src="https://github.com/user-attachments/assets/c45daf55-c54e-4792-baa9-a312959cc80d" />
 
