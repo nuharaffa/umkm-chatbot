@@ -8,7 +8,9 @@
 
 ## Demo
 
-🌐 Live: [umkm.nuharaffa.com](https://umkm.nuharaffa.com)
+🌐 Live: **[umkm.nuharaffa.com](https://umkm.nuharaffa.com)**
+
+<img width="600" height=auto alt="image" src="https://github.com/user-attachments/assets/c45daf55-c54e-4792-baa9-a312959cc80d" />
 
 ---
 
